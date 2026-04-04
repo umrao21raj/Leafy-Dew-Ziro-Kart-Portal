@@ -7,7 +7,7 @@ import json
 import re
 
 # --- 🚨 SECURE CLOUD API KEY SETUP 🚨 ---
-GEMINI_API_KEY = st.secrets["AIzaSyCBza9ik6QMGXuHqcYpx1BISPu3CkJB_GI"]
+GEMINI_API_KEY = st.secrets["GEMINI_API_KEY"]
 
 # --- PAGE SETUP ---
 st.set_page_config(page_title="Leafy Dew Command Center", layout="wide", page_icon="🌿")
